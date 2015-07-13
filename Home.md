@@ -1,5 +1,5 @@
 Welcome to the Sximo-Codeigniter wiki!
-SximoBuilder is a powerful automation tool that can generate a full set of PHP quickly from MySQL.
+**SximoBuilder** is a powerful automation tool that can generate a full set of PHP quickly from MySQL.
 
 You can instantly create web sites that allow users to view, edit, search, add and delete records on the web. SximoBuilder is designed for high flexibility, numerous options enable you to generate PHP applications that best suits your needs.
 
