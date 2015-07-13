@@ -1,7 +1,7 @@
 
 ####Getting Started
 - [Installation ](#)
-- [Create Your First Module](#)
+- [Create Your First Module](http://www.sximobuilder.com/Codeigniter-Development-Guide?item=68)
 - [How to Edit Modules](#)
 - [Module SQL](#)
 - [Module Grid Table ](#)
