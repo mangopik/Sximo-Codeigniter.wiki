@@ -42,8 +42,7 @@
 #### Troubleshooting
 - [Failed to remove any created module Updated ](#)
 - [Error 404 on inner page](#)
-- [Error RuntimeException : You need specify a file ](#)
-- [path to store ](#)
+- [Error RuntimeException : You need specify a file path to store ](#)
 - [the seed.](#)
 - [Failed to save or update form](#)
 - [Error : Can not find module](#)
